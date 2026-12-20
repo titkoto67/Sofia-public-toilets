@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "Sofia Toilets – Обществени тоалетни",
+  "short_name": "Sofia Toilets",
+  "description": "Карта на обществените тоалетни в София.",
+  "lang": "bg",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101923",
+  "theme_color": "#101923",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
