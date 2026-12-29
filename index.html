@@ -23,6 +23,9 @@
 @media(pointer:coarse){#touch{display:flex}#help{display:none}#speedo{bottom:155px;right:18px}.speed{font-size:34px}#mission{top:auto;bottom:150px;right:12px;width:180px}#hud{width:190px;padding:11px 12px}.money{font-size:21px}.stat{padding:6px}.stat strong{font-size:12px}}
 @media(max-width:390px){#mission{width:155px;min-width:0;padding:9px}#mission p{font-size:10px}.pad{grid-template-columns:repeat(3,46px);grid-template-rows:repeat(2,45px)}.actions button{width:53px;height:52px}}
 </style>
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js"}}
+</script>
 </head>
 <body>
 <div id="game"></div>
@@ -34,7 +37,7 @@
 <div id="touch"><div class="pad"><span></span><button class="touchbtn" data-key="w">▲</button><span></span><button class="touchbtn" data-key="a">◀</button><button class="touchbtn" data-key="s">▼</button><button class="touchbtn" data-key="d">▶</button></div><div class="actions"><button class="touchbtn" data-key=" ">BRAKE</button><button class="touchbtn" id="interactTouch">ИЗЛЕЗ</button><button class="touchbtn" id="resetTouch">RESET</button></div></div>
 <div id="start"><div class="start-card"><div class="eyebrow">OPEN WORLD · BETA 0.1</div><h1>GTA 7 <span>SOFIA</span></h1><p>Добре дошъл в София. Качваш се в Audi RS7 и започваш първата си обиколка из града. Събери наградите от мисиите и внимавай с трафика.</p><p><b>Компютър:</b> WASD / стрелки, E за влизане и излизане от автомобила.<br><b>Телефон:</b> натисни „ИЗЛЕЗ“ за пеш режим и „КАЧИ СЕ“ до автомобила.</p><button id="startBtn">ВЛЕЗ В ИГРАТА</button></div></div>
 <script type="module">
-import * as THREE from 'https://unpkg.com/three@0.170.0/build/three.module.js';
+import * as THREE from 'three';
 import { GLTFLoader } from 'https://unpkg.com/three@0.170.0/examples/jsm/loaders/GLTFLoader.js';
 const $=id=>document.getElementById(id);
 const scene=new THREE.Scene();scene.background=new THREE.Color(0x9bb7c5);scene.fog=new THREE.Fog(0x9bb7c5,170,650);
