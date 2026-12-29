@@ -68,8 +68,8 @@ rs7Loader.load(RS7_MODEL_URL,(gltf)=>{
   model.position.x-=center.x*carScale;
   model.position.z-=center.z*carScale;
   model.position.y-=bounds.min.y*carScale;
-  model.position.y+=0.06;
-  model.rotation.y=Math.PI;
+  model.position.y+=0.42;
+  model.rotation.y=0;
   model.traverse(o=>{if(o.isMesh){o.castShadow=false;o.receiveShadow=false;if(o.material){o.material.side=THREE.FrontSide}}});
   player.clear();
   player.add(model);
